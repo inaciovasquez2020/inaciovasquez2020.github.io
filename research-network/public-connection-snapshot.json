@@ -1,7 +1,7 @@
 {
   "schema_version": "public-5d-repository-boundaries-v1",
-  "captured_date_utc": "2026-11-27",
-  "inventory_source": "21-public-repository catalogue dated 2026-11-13; three additional source-linked mathematical comparisons checked 2026-11-27. No full inventory re-audit. Private repositories excluded.",
+  "captured_date_utc": "2026-11-28",
+  "inventory_source": "21-public-repository catalogue dated 2026-11-13; three additional source-linked mathematical comparisons checked 2026-11-27. No full inventory re-audit. Private repositories excluded.; continuum recovery evidence for existing edge e34 checked 2026-11-28, no full inventory re-audit.",
   "interpretation": {
     "documented": "Publicly documented source or methodological routing, NOT a new theorem",
     "future": "Explicit hypothetical transfer requiring a new proof/counterexample",
@@ -611,10 +611,10 @@
       "source": "dfm-mkc-cosmology",
       "target": "chronos-urf-rr",
       "kind": "documented",
-      "name": "Causal projection and pointwise decision loss",
-      "boundary": "Flat-coordinate diamond projection and algebraic pointwise loss; continuum measure, physical 5D detection and wider integration OPEN/pending at checkpoint.",
-      "evidence": "Chronos #1392 exact PR revision: Mac 11/11 audit and dedicated Linux Lean CI PASS; broader CI pending. Chronos.CosmologyBridge.no_perfect_visible_decoder.",
-      "source_url": "https://github.com/inaciovasquez2020/chronos-urf-rr/blob/2ed7df1497824343fce34924501d42a220c3006f/research/certificates/cosmology_causal_projection/receipt/CausalProjection.lean"
+      "name": "Causal projection and continuum recovery obstruction",
+      "boundary": "Restricted dimensionless weighted continuum pair law only. Formal original-metric reduction, physical independent-sampling identification, strip-to-integrated-expression link, empirical 5D detection and independent novelty remain OPEN.",
+      "evidence": "Chronos #1401 merged; 34/34 Lean declarations audited, all four pre-merge workflows PASS. Integrated Bayes minimum attained, normalization positive and finite, every measurable visible-only decoder has a strictly positive quantitative error bound for 0 ≤ ε < 1.",
+      "source_url": "https://github.com/inaciovasquez2020/chronos-urf-rr/blob/64fbf6662c16efdc395c83c2a29eaeac0afefa92/research/certificates/continuum_strip_measure_20261128/QuantitativeCausalRisk.lean.inc"
     }
   ],
   "not_verified": [
@@ -874,5 +874,32 @@
     ],
     "status": "Mac LEAN_VERIFIED; fresh BFF Linux reproduction pending at pinned PR revision; no new network edges.",
     "scope": "Classical optimal-recovery foundations; scalar affine transfer under specified equivalences; bounded cyclic Markov family. Fundamental physical law, empirical validation and independent novelty OPEN."
+  },
+  "continuum_recovery_checkpoint": {
+    "captured_date_utc": "2026-11-28",
+    "status": "LEAN_VERIFIED",
+    "pr_url": "https://github.com/inaciovasquez2020/chronos-urf-rr/pull/1401",
+    "verified_head": "2b45fb3205f7e85de47c7938ea29624d2dcca4b7",
+    "merged_commit": "64fbf6662c16efdc395c83c2a29eaeac0afefa92",
+    "source_url": "https://github.com/inaciovasquez2020/chronos-urf-rr/blob/64fbf6662c16efdc395c83c2a29eaeac0afefa92/research/certificates/continuum_strip_measure_20261128/QuantitativeCausalRisk.lean.inc",
+    "integrated_source_url": "https://github.com/inaciovasquez2020/chronos-urf-rr/blob/64fbf6662c16efdc395c83c2a29eaeac0afefa92/research/certificates/continuum_strip_measure_20261128/IntegratedCausalRisk.lean.inc",
+    "receipt_url": "https://github.com/inaciovasquez2020/chronos-urf-rr/actions/runs/46186532041/job/141107594037",
+    "audited_declarations": 34,
+    "pre_merge_workflows_passed": 4,
+    "allowed_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "hypothesis": "0 ≤ ε < 1",
+    "bound": "R(D) ≥ 2^(-46) × ((1−ε)/(1+ε))^10 > 0",
+    "load_bearing": [
+      "Chronos.CosmologyBridge.Continuum.fullPairLaw_integrated_bayes",
+      "Chronos.CosmologyBridge.Continuum.fullPairBase_normalization_nondegenerate",
+      "Chronos.CosmologyBridge.Continuum.fullPairLaw_every_decoder_positive"
+    ],
+    "scope": "Restricted dimensionless weighted continuum pair law only. Formal original-metric reduction, physical independent-sampling identification, strip-to-integrated-expression link, empirical 5D detection and independent novelty remain OPEN.",
+    "existing_edge_id": "e34",
+    "new_edges": 0
   }
 }
