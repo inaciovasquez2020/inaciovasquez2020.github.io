@@ -83,3 +83,14 @@ test('alignment extraction preserves tokens and refuses ambiguous columns',()=>{
  }
  assert.throws(()=>extractEquations('\\[x&=x\\]'),UnsupportedClaim);
 });
+
+test('delimiter fidelity and exact boundary regressions',()=>{
+ for(const eq of ['(x+1}=x+1','{x+1)=x+1','x^{2)=x^2','x^(2}=x^2',
+   'x^12=x^12','x^{17}=x^{17}','x^{16}x^{16}x=0'])
+   assert.throws(()=>verifyEquation(eq),UnsupportedClaim,eq);
+ for(const eq of ['x^{16}=x^{16}','x^(12)=x^{12}',
+   'x^{16}x^{16}=x^{16}x^{16}','(x+1)^2=x^2+2x+1'])
+   check(eq,'EXACT_CERTIFICATE_PASS');
+ check('1000000^9+1=1000000^9','REFUTED');
+ check('-x^2=(-x)^2','REFUTED');
+});

@@ -31,4 +31,4 @@ The source equation, normalized claim, method and exact witnesses must remain di
 
 ## Release and status boundary
 
-This document describes the candidate parsing policy on **draft PR #31**. Until merged, production may retain the earlier behavior. A separate input-mode selector (ASCII versus full LaTeX) could improve compatibility later, but is **not implemented** by this change. The verified source-of-truth is `math-lab/engine.mjs` plus executable `math-lab/test_*.mjs` tests; this prose is not itself a proof of parser soundness.
+This document describes the parsing policy implemented in the repository. Matching parentheses and braces are required before normalization. Deployment may lag the repository revision. A separate input-mode selector (ASCII versus full LaTeX) could improve compatibility later, but is **not implemented** by this change. The verified source-of-truth is `math-lab/engine.mjs` plus executable `math-lab/test_*.mjs` tests; this prose is not itself a proof of parser soundness.
