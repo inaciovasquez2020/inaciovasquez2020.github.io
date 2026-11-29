@@ -61,10 +61,10 @@ function translateLatex(text) {
     } else if (c === ')' || c === '}') {
       const expected = c === ')' ? '(' : '{';
       if (delimiters.pop() !== expected)
-        fail('Mismatched expression delimiters.');
+        fail('Unsupported LaTeX/Python syntax. Allowed: integer literals, x, +, -, multiplication, parentheses, and literal powers.');
     }
   }
-  if (delimiters.length) fail('Unclosed expression delimiter.');
+  if (delimiters.length) fail('Unsupported LaTeX/Python syntax. Allowed: integer literals, x, +, -, multiplication, parentheses, and literal powers.');
   s=s.replace(/\{/g,'(').replace(/\}/g,')');
   if(s.length>MAX_EXPR)fail('Expression exceeds 512 characters.');
   return s;
