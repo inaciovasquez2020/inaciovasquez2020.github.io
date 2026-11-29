@@ -53,6 +53,18 @@ function translateLatex(text) {
   if(!s.trim())fail('Empty expression.');
   // Distinguish x^2 from symbols and reject hexadecimal or Python comments.
   if(/0x[0-9]/.test(s))fail('Hex-like tokens are ambiguous; use explicit multiplication.');
+  // Preserve delimiter types before mapping TeX braces to parentheses.
+  const delimiters = [];
+  for (const c of s) {
+    if (c === '(' || c === '{') {
+      delimiters.push(c);
+    } else if (c === ')' || c === '}') {
+      const expected = c === ')' ? '(' : '{';
+      if (delimiters.pop() !== expected)
+        fail('Mismatched expression delimiters.');
+    }
+  }
+  if (delimiters.length) fail('Unclosed expression delimiter.');
   s=s.replace(/\{/g,'(').replace(/\}/g,')');
   if(s.length>MAX_EXPR)fail('Expression exceeds 512 characters.');
   return s;
