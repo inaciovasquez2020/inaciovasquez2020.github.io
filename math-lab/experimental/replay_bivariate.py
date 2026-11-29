@@ -163,10 +163,31 @@ def build(tree, guard):
     raise ReplayError('unsupported grammar')
 
 def eval_poly(coeffs,x,y):
-    total=0
-    for (i,j),value in coeffs.items():
-        total=bits(total+bits(value*x**i*y**j))
-    return total
+    # Independent mathematical comparison: normalization may change the
+    # intermediate evaluation sizes. The AST, not this sum, defines admission.
+    return sum(value*x**i*y**j for (i,j),value in coeffs.items())
+
+def eval_tree(tree,x,y):
+    """Apply the browser's bit cap at every original expression node."""
+    if isinstance(tree, ast.Constant):
+        return bits(tree.value)
+    if isinstance(tree, ast.Name):
+        return bits(x if tree.id == 'x' else y)
+    if isinstance(tree, ast.UnaryOp):
+        a = eval_tree(tree.operand,x,y)
+        return bits(-a if isinstance(tree.op, ast.USub) else a)
+    if isinstance(tree, ast.BinOp):
+        a = eval_tree(tree.left,x,y)
+        if isinstance(tree.op, ast.Pow):
+            return bits(a**tree.right.value)
+        b = eval_tree(tree.right,x,y)
+        if isinstance(tree.op, ast.Add):
+            return bits(a+b)
+        if isinstance(tree.op, ast.Sub):
+            return bits(a-b)
+        if isinstance(tree.op, ast.Mult):
+            return bits(a*b)
+    raise ReplayError('unsupported evaluation tree')
 
 def replay(report):
     require(type(report) is dict, 'report object')
@@ -178,14 +199,17 @@ def replay(report):
     eq=report.get('equation')
     require(isinstance(eq,str) and len(eq)<=1024 and eq.count('=')==1,'equation')
     left,right=eq.split('=')
-    lp,ld=build(parse(left),[0])
-    rp,rd=build(parse(right),[0])
+    lt,rt=parse(left),parse(right)
+    lp,ld=build(lt,[0])
+    rp,rd=build(rt,[0])
     dx=max(ld[0],rd[0]);dy=max(ld[1],rd[1])
     mismatch=None;checks=0
     for x in range(dx+1):
         for y in range(dy+1):
             checks+=1
-            a,b=eval_poly(lp,x,y),eval_poly(rp,x,y)
+            a,b=eval_tree(lt,x,y),eval_tree(rt,x,y)
+            require(a == eval_poly(lp,x,y) and b == eval_poly(rp,x,y),
+                    'tree-coefficient evaluation disagreement')
             if a!=b:
                 mismatch={'x':x,'y':y,'lhs':str(a),'rhs':str(b)}
                 break

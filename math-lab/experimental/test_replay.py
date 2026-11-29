@@ -103,6 +103,21 @@ class ReplayTest(unittest.TestCase):
         eq='('*32+'x'+')'*32+'=x'
         self.assertEqual(replay(from_js(eq))['status'], 'REPLAY_PASS')
 
+    def test_resource_limit_before_cancellation(self):
+        term = '((1000000^8)^8)*((1000000^8)^4)*1000000^6*x^8'
+        eq = term+'-'+term+'=0'
+        # The browser cannot issue this report: at x=4 a subtree exceeds 2048 bits.
+        with self.assertRaises(subprocess.CalledProcessError) as caught:
+            from_js(eq)
+        self.assertIn('Integer resource limit exceeded', caught.exception.stderr)
+        forged = from_js('x^8-x^8=0')
+        forged['equation'] = eq
+        with self.assertRaisesRegex(ReplayError,'integer resource limit'):
+            replay(forged)
+        # A smaller coefficient still permits the same syntactic cancellation.
+        safe = eq.replace('1000000^6','1000000^5')
+        self.assertEqual(replay(from_js(safe))['status'],'REPLAY_PASS')
+
     def test_deterministic_sweep(self):
         for a in range(1,11):
             for b in range(1,11):
