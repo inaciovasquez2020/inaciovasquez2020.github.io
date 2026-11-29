@@ -3,6 +3,7 @@
 export const LOCALES=Object.freeze({
   "en": {
     "languageLabel": "LANGUAGE",
+    "bivariateBeta": "Bivariate algebra beta",
     "howTo": "How to use",
     "aiHelp": "AI & LaTeX",
     "hero": "Math Verification Lab.",
@@ -28,6 +29,7 @@ export const LOCALES=Object.freeze({
   },
   "es": {
     "languageLabel": "IDIOMA",
+    "bivariateBeta": "Álgebra bivariada beta",
     "howTo": "Cómo utilizar",
     "aiHelp": "IA y LaTeX",
     "hero": "Laboratorio de verificación matemática.",
@@ -53,6 +55,7 @@ export const LOCALES=Object.freeze({
   },
   "pt-BR": {
     "languageLabel": "IDIOMA",
+    "bivariateBeta": "Álgebra bivariada beta",
     "howTo": "Como usar",
     "aiHelp": "IA e LaTeX",
     "hero": "Laboratório de verificação matemática.",
@@ -78,6 +81,7 @@ export const LOCALES=Object.freeze({
   },
   "zh-Hans": {
     "languageLabel": "语言",
+    "bivariateBeta": "二元代数测试版",
     "howTo": "使用说明",
     "aiHelp": "AI 与 LaTeX",
     "hero": "数学验证实验室。",
@@ -103,6 +107,7 @@ export const LOCALES=Object.freeze({
   },
   "fr": {
     "languageLabel": "LANGUE",
+    "bivariateBeta": "Algèbre bivariée bêta",
     "howTo": "Mode d’emploi",
     "aiHelp": "IA et LaTeX",
     "hero": "Laboratoire de vérification mathématique.",
@@ -128,6 +133,7 @@ export const LOCALES=Object.freeze({
   },
   "de": {
     "languageLabel": "SPRACHE",
+    "bivariateBeta": "Bivariate Algebra (Beta)",
     "howTo": "Anleitung",
     "aiHelp": "KI und LaTeX",
     "hero": "Labor für mathematische Verifikation.",
