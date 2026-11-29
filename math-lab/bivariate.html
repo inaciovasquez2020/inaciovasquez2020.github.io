@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bivariate algebra beta | Math Verification Lab</title><link rel="stylesheet" href="styles.css">
+<style>main{max-width:760px;margin:auto;padding:20px;line-height:1.6}textarea,pre{box-sizing:border-box;width:100%;max-width:100%;white-space:pre-wrap;overflow-wrap:anywhere}textarea{font:inherit}button,select{margin:.4rem 0}label{display:block}label input{margin-right:.5rem}button:disabled{opacity:.55}pre{padding:12px;border:1px solid #8885}code{overflow-wrap:anywhere}</style>
+<script type="module" src="bivariate-ui.mjs"></script></head><body><main>
+<p><a href="index.html" data-copy="back">Math Lab</a></p>
+<label for="language" data-copy="language">Language</label><select id="language"><option value="en">English</option><option value="es">Español</option><option value="pt-BR">Português (Brasil)</option><option value="zh-Hans">简体中文</option><option value="fr">Français</option><option value="de">Deutsch</option></select>
+<h1 data-copy="title">Bivariate algebra beta</h1>
+<p data-copy="scope">Integer polynomial identities in x and y only. Explicit multiplication (*), ASCII powers 0–8, syntactic bidegree at most (8,8). No division, LaTeX, or general proof checking.</p>
+<p data-copy="privacy">Input stays on this device. Export contains the full equation; review before sharing. Not Lean verification.</p>
+<label for="equation" data-copy="equation">Equation</label>
+<textarea id="equation" rows="4" maxlength="1024" spellcheck="false">(x+y)^2=x^2+2*x*y+y^2</textarea>
+<label><input id="confirm" type="checkbox"><span data-copy="confirm">I confirm the input and the restricted algebra scope.</span></label>
+<button id="run" type="button" disabled data-copy="run">Check identity</button>
+<button id="export" type="button" disabled data-copy="export">Download replay JSON</button>
+<p id="status" role="status" aria-live="polite">NOT_RUN</p><p id="detail"></p><pre id="report" hidden></pre>
+<p data-copy="replay">The report preserves the legacy experimental schema, including website_integrated:false. This field refers to the original engine contract, not page availability. Independent Python replay is offline and separate.</p>
+<p><code>python3 math-lab/experimental/replay_bivariate.py report.json</code></p>
+</main></body></html>

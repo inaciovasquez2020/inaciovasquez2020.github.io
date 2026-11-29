@@ -1,9 +1,8 @@
 # Experimental exact bivariate polynomial checker
 
-Status: **EXPERIMENTAL / NOT WEBSITE-INTEGRATED**.
+Status: **EXPERIMENTAL ENGINE / SEPARATE BROWSER BETA**.
 
-This directory is independent of `math-lab/engine.mjs`, `ui.mjs`,
-the public website, and the current univariate Python replay contract.
+This engine is exposed through the separate `math-lab/bivariate.html` beta page, independently of the univariate engine and replay contract.
 
 ## Exact scope
 - Ring: integer-coefficient polynomials `Z[x,y]` with standard equality.
@@ -43,13 +42,11 @@ The Python checker independently reconstructs polynomial coefficients, degree
 bounds and exact counterexample data and rejects altered report fields.
 A replay result is `REPLAY_PASS` only for a report consistent with its
 embedded equation; **this does not authenticate the original source or turn
-a browser result into a Lean proof**. The experimental output is still not
-connected to the public browser interface, its casebook, or univariate replay.
+a browser result into a Lean proof**. The experimental output is available from the separate beta page, not the univariate casebook or replay.
 The source and result must be archived together by the operator.
 
 Do **not** feed these reports to the univariate casebook/Python replay.
-The `website_integrated` field must remain false until separate browser
-validation and review. No public feature is advertised.
+The legacy `website_integrated` field remains false for schema compatibility: it is an engine-contract marker, not a live deployment claim. The separate beta page does not change any report fields.
 
 
 No theorem outside the supported polynomial ring is established.

@@ -36,6 +36,9 @@ jobs:
           node --test math-lab/experimental/test_bivariate.mjs
           python3 -m unittest discover -s math-lab/experimental -p 'test_replay.py' -v
 
+      - name: Bivariate browser integration and exported-report replay
+        run: python3 tests/test_math_lab_bivariate_browser.py
+
       - name: Homepage six-language localization and interactive parity
         run: |
           node --check site-i18n.mjs
