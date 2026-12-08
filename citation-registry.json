@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "as_of": "2026-12-07",
+  "author": {
+    "name": "Inacio F. Vasquez",
+    "orcid": "https://orcid.org/0009-0008-8459-3400"
+  },
+  "scope": "Selected public repository artifacts, not a complete publication census or peer-reviewed bibliography. Merge and source metadata inspected; no new proof replay.",
+  "records": [
+    {
+      "id": "chronos-continuum-recovery-20261128",
+      "title": "Continuum causal recovery and positive Bayes-risk bound",
+      "repo": "chronos-urf-rr",
+      "pr": 1401,
+      "commit": "64fbf6662c16efdc395c83c2a29eaeac0afefa92",
+      "status": "LEAN_VERIFIED_REPORTED",
+      "scope": "Specified dimensionless weighted continuum pair law; physical sampling identification and novelty remain open.",
+      "url": "https://github.com/inaciovasquez2020/chronos-urf-rr/commit/64fbf6662c16efdc395c83c2a29eaeac0afefa92",
+      "review_url": "https://github.com/inaciovasquez2020/chronos-urf-rr/pull/1401",
+      "doi": null
+    },
+    {
+      "id": "urf-general-radius-support",
+      "title": "General-radius support cycle-space equivalence",
+      "repo": "urf-core",
+      "pr": 621,
+      "commit": "2df13a2432c034be02770c88b7a856a9b66b0809",
+      "status": "MERGED_FORMAL_ARTIFACT",
+      "scope": "Finite simple graphs and coefficient fields; no global URF or complexity closure. Consult exact verification receipts.",
+      "url": "https://github.com/inaciovasquez2020/urf-core/commit/2df13a2432c034be02770c88b7a856a9b66b0809",
+      "review_url": "https://github.com/inaciovasquez2020/urf-core/pull/621",
+      "doi": null
+    },
+    {
+      "id": "poincare-finite-counterexamples",
+      "title": "Finite C6 and CREEPER high-fan counterexample certificates",
+      "repo": "poincare-new-derivation",
+      "pr": 205,
+      "commit": "e5755492dbe97822733cc2b07d12aa7bb507d257",
+      "status": "MERGED_COMPUTATIONAL_ARTIFACT",
+      "scope": "Historical finite-computation scope; Lean not run for fixtures; independent global Poincare derivation open.",
+      "url": "https://github.com/inaciovasquez2020/poincare-new-derivation/commit/e5755492dbe97822733cc2b07d12aa7bb507d257",
+      "review_url": "https://github.com/inaciovasquez2020/poincare-new-derivation/pull/205",
+      "doi": null
+    },
+    {
+      "id": "bff-scalar-recovery",
+      "title": "Universal scalar recovery and sharp noisy dissipation",
+      "repo": "biological-friction-framework",
+      "pr": 119,
+      "commit": "7018c19b385cc6d8373b23b8de1b19a5725d6e60",
+      "status": "MERGED_FORMAL_ARTIFACT",
+      "scope": "Specified recovery models; Mac verification reported; empirical validation and novelty remain open.",
+      "url": "https://github.com/inaciovasquez2020/biological-friction-framework/commit/7018c19b385cc6d8373b23b8de1b19a5725d6e60",
+      "review_url": "https://github.com/inaciovasquez2020/biological-friction-framework/pull/119",
+      "doi": null
+    }
+  ],
+  "expository_resources": [
+    {
+      "title": "URF textbook",
+      "url": "https://github.com/inaciovasquez2020/urf-textbook",
+      "doi": null
+    }
+  ],
+  "external_engagement": [
+    {
+      "url": "https://github.com/leanprover/cslib/pull/1199",
+      "status": "OPEN_NO_SUBMITTED_REVIEWS",
+      "kind": "Author-submitted upstream contribution"
+    }
+  ],
+  "citation_audit": {
+    "independent_citations_confirmed": 0,
+    "census_complete": false,
+    "note": "No independently attributable scholarly citation located in the limited audit; actual totals unknown."
+  }
+}
