@@ -1,0 +1,26 @@
+name: Live citation HTTP audit
+on:
+  push:
+    branches:
+      - audit/live-citation-http-20261208
+permissions:
+  contents: read
+jobs:
+  verify-live:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - name: Verify deployed public citation files against reviewed Git blobs
+        shell: bash
+        run: |
+          set -euo pipefail
+          OUT="$(mktemp -d)"
+          trap 'rm -rf "$OUT"' EXIT
+          BASE="https://inaciovasquez2020.github.io"
+          curl --proto '=https' --tlsv1.2 --fail --silent --show-error --location --max-redirs 2 --connect-timeout 10 --max-time 25 --retry 1 "$BASE/citation-registry.json" -o "$OUT/registry.json"
+          curl --proto '=https' --tlsv1.2 --fail --silent --show-error --location --max-redirs 2 --connect-timeout 10 --max-time 25 --retry 1 "$BASE/publications.html" -o "$OUT/publications.html"
+          test "$(git hash-object "$OUT/registry.json")" = "455b0158420a499af0f9efec3b3a2f7a052da74f"
+          test "$(git hash-object "$OUT/publications.html")" = "5f37c0f571b74e52de197830deb82d71a8eb1ea4"
+          python3 -m json.tool "$OUT/registry.json" >/dev/null
+          grep -Fq 'id="public-citation-registry"' "$OUT/publications.html"
+          echo 'LIVE_HTTP_AND_EXACT_BLOBS := PASS'
