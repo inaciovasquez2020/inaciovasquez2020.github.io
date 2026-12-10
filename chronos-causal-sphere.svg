@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="510" viewBox="0 0 900 510" role="img" aria-labelledby="title desc">
+<title id="title">Chronos: local causal directions and event order</title>
+<desc id="desc">Left: rays from a local event illustrate normalized future null directions on a sphere. Right: a causal diamond with example ordered events and cross-direction causal links. Neither panel depicts physical spikes or the global shape of the universe.</desc>
+<defs><radialGradient id="sphere" cx="34%" cy="30%" r="70%"><stop offset="0%" stop-color="#e6f3fa"/><stop offset="100%" stop-color="#9ac7e2" stop-opacity=".35"/></radialGradient><marker id="arrow" markerWidth="7" markerHeight="7" refX="5.5" refY="3.5" orient="auto"><path d="M0 0 L7 3.5 L0 7Z" fill="#405d72"/></marker></defs>
+<rect width="900" height="510" fill="#f8fafc"/><rect x="20" y="20" width="860" height="470" rx="16" fill="white" stroke="#cdd9e3"/>
+<g font-family="system-ui, sans-serif" fill="#17344a">
+<text x="450" y="58" text-anchor="middle" font-size="25" font-weight="650">Chronos · local causal geometry</text>
+<text x="218" y="96" text-anchor="middle" font-size="17" font-weight="600">A. Sphere of null directions</text>
+<text x="660" y="96" text-anchor="middle" font-size="17" font-weight="600">B. Connected causal events</text>
+<path d="M450 86 V400" stroke="#e0e6ec"/>
+<circle cx="218" cy="219" r="112" fill="url(#sphere)" stroke="#6394b6" stroke-width="1.3"/>
+<ellipse cx="218" cy="219" rx="112" ry="38" fill="none" stroke="#6394b6" stroke-dasharray="5 5" opacity=".65"/>
+<path d="M218 219 L239.86 328.85" stroke="#2877a6" stroke-width="1" opacity="0.28"/><circle cx="239.86" cy="328.85" r="2" fill="#2877a6" opacity="0.4"/>
+<path d="M218 219 L222.19 320.23" stroke="#2877a6" stroke-width="1" opacity="0.28"/><circle cx="222.19" cy="320.23" r="2" fill="#2877a6" opacity="0.4"/>
+<path d="M218 219 L155.98 311.62" stroke="#2877a6" stroke-width="1" opacity="0.28"/><circle cx="155.98" cy="311.62" r="2" fill="#2877a6" opacity="0.4"/>
+<path d="M218 219 L276.13 307.31" stroke="#2877a6" stroke-width="1" opacity="0.28"/><circle cx="276.13" cy="307.31" r="2" fill="#2877a6" opacity="0.4"/>
+<path d="M218 219 L181.73 298.69" stroke="#2877a6" stroke-width="1" opacity="0.28"/><circle cx="181.73" cy="298.69" r="2" fill="#2877a6" opacity="0.4"/>
+<path d="M218 219 L256.11 285.77" stroke="#2877a6" stroke-width="1" opacity="0.28"/><circle cx="256.11" cy="285.77" r="2" fill="#2877a6" opacity="0.4"/>
+<path d="M218 219 L135.18 277.15" stroke="#2877a6" stroke-width="1" opacity="0.28"/><circle cx="135.18" cy="277.15" r="2" fill="#2877a6" opacity="0.4"/>
+<path d="M218 219 L313.92 272.85" stroke="#2877a6" stroke-width="1" opacity="0.28"/><circle cx="313.92" cy="272.85" r="2" fill="#2877a6" opacity="0.4"/>
+<path d="M218 219 L204.83 264.23" stroke="#2877a6" stroke-width="1" opacity="0.28"/><circle cx="204.83" cy="264.23" r="2" fill="#2877a6" opacity="0.4"/>
+<path d="M218 219 L294.01 251.31" stroke="#2877a6" stroke-width="1" opacity="0.28"/><circle cx="294.01" cy="251.31" r="2" fill="#2877a6" opacity="0.4"/>
+<path d="M218 219 L147.86 242.69" stroke="#2877a6" stroke-width="1" opacity="0.28"/><circle cx="147.86" cy="242.69" r="2" fill="#2877a6" opacity="0.4"/>
+<path d="M218 219 L242.47 229.77" stroke="#2877a6" stroke-width="1" opacity="0.28"/><circle cx="242.47" cy="229.77" r="2" fill="#2877a6" opacity="0.4"/>
+<path d="M218 219 L111.32 221.15" stroke="#2877a6" stroke-width="1" opacity="0.28"/><circle cx="111.32" cy="221.15" r="2" fill="#2877a6" opacity="0.4"/>
+<path d="M218 219 L319.65 216.85" stroke="#2877a6" stroke-width="1" opacity="0.28"/><circle cx="319.65" cy="216.85" r="2" fill="#2877a6" opacity="0.4"/>
+<path d="M218 219 L180.27 208.23" stroke="#2877a6" stroke-width="1" opacity="0.28"/><circle cx="180.27" cy="208.23" r="2" fill="#2877a6" opacity="0.4"/>
+<path d="M218 219 L277.20 195.31" stroke="#2877a6" stroke-width="1" opacity="0.28"/><circle cx="277.20" cy="195.31" r="2" fill="#2877a6" opacity="0.4"/>
+<path d="M218 219 L133.21 186.69" stroke="#2877a6" stroke-width="1" opacity="0.28"/><circle cx="133.21" cy="186.69" r="2" fill="#2877a6" opacity="0.4"/>
+<path d="M218 219 L323.48 182.38" stroke="#2877a6" stroke-width="1" opacity="0.28"/><circle cx="323.48" cy="182.38" r="2" fill="#2877a6" opacity="0.4"/>
+<path d="M218 219 L218.50 173.77" stroke="#2877a6" stroke-width="1" opacity="0.28"/><circle cx="218.50" cy="173.77" r="2" fill="#2877a6" opacity="0.4"/>
+<path d="M218 219 L120.21 165.15" stroke="#2877a6" stroke-width="1" opacity="0.28"/><circle cx="120.21" cy="165.15" r="2" fill="#2877a6" opacity="0.4"/>
+<path d="M218 219 L294.25 160.85" stroke="#2877a6" stroke-width="1" opacity="0.28"/><circle cx="294.25" cy="160.85" r="2" fill="#2877a6" opacity="0.4"/>
+<path d="M218 219 L170.11 152.23" stroke="#2877a6" stroke-width="1" opacity="0.28"/><circle cx="170.11" cy="152.23" r="2" fill="#2877a6" opacity="0.4"/>
+<path d="M218 219 L245.36 139.31" stroke="#2877a6" stroke-width="1" opacity="0.28"/><circle cx="245.36" cy="139.31" r="2" fill="#2877a6" opacity="0.4"/>
+<path d="M218 219 L155.75 130.69" stroke="#2877a6" stroke-width="1" opacity="0.28"/><circle cx="155.75" cy="130.69" r="2" fill="#2877a6" opacity="0.4"/>
+<path d="M218 219 L278.18 126.38" stroke="#2877a6" stroke-width="1" opacity="0.28"/><circle cx="278.18" cy="126.38" r="2" fill="#2877a6" opacity="0.4"/>
+<path d="M218 219 L207.94 117.77" stroke="#2877a6" stroke-width="1" opacity="0.28"/><circle cx="207.94" cy="117.77" r="2" fill="#2877a6" opacity="0.4"/>
+<path d="M218 219 L190.35 324.54" stroke="#2877a6" stroke-width="1.8" opacity="0.85"/><circle cx="190.35" cy="324.54" r="3.3" fill="#2877a6" opacity="0.95"/>
+<path d="M218 219 L252.15 315.92" stroke="#2877a6" stroke-width="1.8" opacity="0.85"/><circle cx="252.15" cy="315.92" r="3.3" fill="#2877a6" opacity="0.95"/>
+<path d="M218 219 L198.77 303.00" stroke="#2877a6" stroke-width="1.8" opacity="0.85"/><circle cx="198.77" cy="303.00" r="3.3" fill="#2877a6" opacity="0.95"/>
+<path d="M218 219 L295.81 294.38" stroke="#2877a6" stroke-width="1.8" opacity="0.85"/><circle cx="295.81" cy="294.38" r="3.3" fill="#2877a6" opacity="0.95"/>
+<path d="M218 219 L137.99 290.08" stroke="#2877a6" stroke-width="1.8" opacity="0.85"/><circle cx="137.99" cy="290.08" r="3.3" fill="#2877a6" opacity="0.95"/>
+<path d="M218 219 L245.82 281.46" stroke="#2877a6" stroke-width="1.8" opacity="0.85"/><circle cx="245.82" cy="281.46" r="3.3" fill="#2877a6" opacity="0.95"/>
+<path d="M218 219 L160.23 268.54" stroke="#2877a6" stroke-width="1.8" opacity="0.85"/><circle cx="160.23" cy="268.54" r="3.3" fill="#2877a6" opacity="0.95"/>
+<path d="M218 219 L297.72 259.92" stroke="#2877a6" stroke-width="1.8" opacity="0.85"/><circle cx="297.72" cy="259.92" r="3.3" fill="#2877a6" opacity="0.95"/>
+<path d="M218 219 L112.24 255.62" stroke="#2877a6" stroke-width="1.8" opacity="0.85"/><circle cx="112.24" cy="255.62" r="3.3" fill="#2877a6" opacity="0.95"/>
+<path d="M218 219 L212.99 247.00" stroke="#2877a6" stroke-width="1.8" opacity="0.85"/><circle cx="212.99" cy="247.00" r="3.3" fill="#2877a6" opacity="0.95"/>
+<path d="M218 219 L327.32 238.38" stroke="#2877a6" stroke-width="1.8" opacity="0.85"/><circle cx="327.32" cy="238.38" r="3.3" fill="#2877a6" opacity="0.95"/>
+<path d="M218 219 L126.90 234.08" stroke="#2877a6" stroke-width="1.8" opacity="0.85"/><circle cx="126.90" cy="234.08" r="3.3" fill="#2877a6" opacity="0.95"/>
+<path d="M218 219 L273.59 225.46" stroke="#2877a6" stroke-width="1.8" opacity="0.85"/><circle cx="273.59" cy="225.46" r="3.3" fill="#2877a6" opacity="0.95"/>
+<path d="M218 219 L174.83 212.54" stroke="#2877a6" stroke-width="1.8" opacity="0.85"/><circle cx="174.83" cy="212.54" r="3.3" fill="#2877a6" opacity="0.95"/>
+<path d="M218 219 L316.24 203.92" stroke="#2877a6" stroke-width="1.8" opacity="0.85"/><circle cx="316.24" cy="203.92" r="3.3" fill="#2877a6" opacity="0.95"/>
+<path d="M218 219 L111.33 199.62" stroke="#2877a6" stroke-width="1.8" opacity="0.85"/><circle cx="111.33" cy="199.62" r="3.3" fill="#2877a6" opacity="0.95"/>
+<path d="M218 219 L236.37 191.00" stroke="#2877a6" stroke-width="1.8" opacity="0.85"/><circle cx="236.37" cy="191.00" r="3.3" fill="#2877a6" opacity="0.95"/>
+<path d="M218 219 L147.20 178.08" stroke="#2877a6" stroke-width="1.8" opacity="0.85"/><circle cx="147.20" cy="178.08" r="3.3" fill="#2877a6" opacity="0.95"/>
+<path d="M218 219 L285.49 169.46" stroke="#2877a6" stroke-width="1.8" opacity="0.85"/><circle cx="285.49" cy="169.46" r="3.3" fill="#2877a6" opacity="0.95"/>
+<path d="M218 219 L201.36 156.54" stroke="#2877a6" stroke-width="1.8" opacity="0.85"/><circle cx="201.36" cy="156.54" r="3.3" fill="#2877a6" opacity="0.95"/>
+<path d="M218 219 L301.48 147.92" stroke="#2877a6" stroke-width="1.8" opacity="0.85"/><circle cx="301.48" cy="147.92" r="3.3" fill="#2877a6" opacity="0.95"/>
+<path d="M218 219 L144.31 143.62" stroke="#2877a6" stroke-width="1.8" opacity="0.85"/><circle cx="144.31" cy="143.62" r="3.3" fill="#2877a6" opacity="0.95"/>
+<path d="M218 219 L245.93 135.00" stroke="#2877a6" stroke-width="1.8" opacity="0.85"/><circle cx="245.93" cy="135.00" r="3.3" fill="#2877a6" opacity="0.95"/>
+<path d="M218 219 L189.62 122.08" stroke="#2877a6" stroke-width="1.8" opacity="0.85"/><circle cx="189.62" cy="122.08" r="3.3" fill="#2877a6" opacity="0.95"/>
+<path d="M218 219 L248.57 113.46" stroke="#2877a6" stroke-width="1.8" opacity="0.85"/><circle cx="248.57" cy="113.46" r="3.3" fill="#2877a6" opacity="0.95"/>
+<path d="M218 219 L196.31 109.15" stroke="#2877a6" stroke-width="1.8" opacity="0.85"/><circle cx="196.31" cy="109.15" r="3.3" fill="#2877a6" opacity="0.95"/>
+<circle cx="218" cy="219" r="7" fill="#17344a" stroke="white" stroke-width="1.4"/>
+<path d="M224 224 L280 260 H360" stroke="#405d72" fill="none"/><text x="360" y="279" text-anchor="end" font-size="14">Local event p</text>
+<text x="218" y="363" text-anchor="middle" font-size="15">Future null directions: S²</text>
+<text x="218" y="387" text-anchor="middle" font-size="12" fill="#506b80">Finite rays shown; continuum directions idealized</text>
+<path d="M655 110 L773 228 L655 346 L537 228Z" fill="#e9f4fa" stroke="#6394b6" stroke-width="1.5" stroke-dasharray="5 4"/>
+<g stroke="#2877a6" stroke-width="2.2" fill="none">
+<path d="M655 333 L619 280 L581 229 L620 176 L655 123 M655 333 L693 280 L727 229 L689 176 L655 123 M619 280 L655 229 L689 176 M693 280 L655 229 L620 176"/>
+</g><g fill="#2877a6" stroke="white" stroke-width="1.2"><circle cx="655" cy="333" r="5.6"/><circle cx="619" cy="280" r="5.6"/><circle cx="693" cy="280" r="5.6"/><circle cx="581" cy="229" r="5.6"/><circle cx="655" cy="229" r="5.6"/><circle cx="727" cy="229" r="5.6"/><circle cx="620" cy="176" r="5.6"/><circle cx="689" cy="176" r="5.6"/><circle cx="655" cy="123" r="5.6"/></g>
+<path d="M810 328 V132" stroke="#405d72" stroke-width="1.5" marker-end="url(#arrow)"/><text x="819" y="226" font-size="13">t</text>
+<text x="655" y="363" text-anchor="middle" font-size="15">Causal order inside a diamond</text><text x="655" y="387" text-anchor="middle" font-size="12" fill="#506b80">Schematic projection; time points upward</text>
+<rect x="45" y="410" width="810" height="58" rx="8" fill="#eef3f7"/>
+<text x="450" y="433" text-anchor="middle" font-size="14" font-weight="600">Illustration under Lorentzian continuum assumptions</text><text x="450" y="454" text-anchor="middle" font-size="13">Not physical spikes, a global spherical universe, or a proof of emergent gravity.</text>
+</g></svg>
