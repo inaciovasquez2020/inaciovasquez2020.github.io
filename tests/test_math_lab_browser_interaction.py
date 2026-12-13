@@ -3,7 +3,6 @@
 from __future__ import annotations
 
 import os
-import html
 from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 import json
@@ -11,6 +10,7 @@ import re
 import shutil
 import subprocess
 import tempfile
+import time
 import threading
 from urllib.parse import urlsplit, parse_qs
 
@@ -187,13 +187,38 @@ window.addEventListener('load',async()=>{
     if($('field-confirm').checked||!$('run').disabled)throw Error('new file reused old consent');
     out.textContent=JSON.stringify({status:'PASS',languages:['en','pt-BR','es','en'],exact_status:'EXACT_CERTIFICATE_PASS',certificate_bytes:evidence.length,bibtex_bytes:bib.length,citation_languages:6});
   }catch(e){out.textContent=JSON.stringify({status:'FAIL',error:String(e.stack||e)});}
+  // Report only after every asynchronous assertion has completed.
+  await fetch('/__ci_interaction_result', {method:'POST',headers:{'Content-Type':'application/json'},body:out.textContent});
 });
 """
+RESULT_READY=threading.Event()
+RESULT=None
+
 class Handler(SimpleHTTPRequestHandler):
     def __init__(self,*args,**kw):
         super().__init__(*args,directory=str(ROOT),**kw)
     def log_message(self,*_args):
         pass
+    def do_POST(self):
+        global RESULT
+        if self.path!='/__ci_interaction_result':
+            return self.send_error(404)
+        try:
+            length=int(self.headers.get('Content-Length','0'))
+            if not 0<length<=16384:
+                raise ValueError('invalid result length')
+            result=json.loads(self.rfile.read(length))
+            if not isinstance(result,dict) or result.get('status') not in ('PASS','FAIL'):
+                raise ValueError('invalid result status')
+        except (ValueError,UnicodeError):
+            return self.send_error(400,'invalid browser result')
+        if RESULT_READY.is_set():
+            return self.send_error(409,'duplicate browser result')
+        RESULT=result
+        RESULT_READY.set()
+        self.send_response(204)
+        self.end_headers()
+
     def do_GET(self):
         split=urlsplit(self.path)
         if split.path!='/math-lab/index.html' or 'ci-interaction' not in parse_qs(split.query):
@@ -216,20 +241,31 @@ with ThreadingHTTPServer(('127.0.0.1',0),Handler) as server:
             url=f'http://127.0.0.1:{server.server_port}/math-lab/index.html?lang=en&ci-interaction=1'
             cmd=[CHROME,'--headless','--no-sandbox','--disable-gpu','--disable-dev-shm-usage',
                  '--disable-background-networking','--no-first-run',
-                 '--virtual-time-budget=15000','--dump-dom',
                  '--window-size=390,844',f'--user-data-dir={tmp}',url]
-            try:
-                p=subprocess.run(cmd,text=True,capture_output=True,timeout=55)
-            except subprocess.TimeoutExpired:
-                raise SystemExit('BROWSER_INTERACTION := INCOMPLETE_TIMEOUT')
-            if p.returncode:
-                raise SystemExit(f'BROWSER_INTERACTION := FAIL_CHROME rc={p.returncode} {p.stderr[-450:]}')
-            match=re.search(r'<pre id="ci-interaction-result">(.*?)</pre>',p.stdout,re.S)
-            if not match:
-                raise SystemExit('BROWSER_INTERACTION := INCOMPLETE_SCRIPT_OR_LOAD; no result marker')
-            if not match.group(1).strip():
-                raise SystemExit('BROWSER_INTERACTION := INCOMPLETE_SCRIPT_PENDING; empty result marker')
-            result=json.loads(html.unescape(match.group(1)))
+            # Chrome's virtual-time DOM dump can finish before real asynchronous
+            # Blob/File reads settle. Wait for the terminal result over loopback
+            # in wall-clock time instead; never count a missing result as PASS.
+            with tempfile.TemporaryFile(mode='w+t') as diagnostics:
+                p=subprocess.Popen(cmd,stdout=subprocess.DEVNULL,stderr=diagnostics)
+                try:
+                    deadline=time.monotonic()+55
+                    while not RESULT_READY.is_set():
+                        if p.poll() is not None:
+                            diagnostics.seek(0)
+                            raise SystemExit(f'BROWSER_INTERACTION := INCOMPLETE_CHROME_EXIT rc={p.returncode} {diagnostics.read()[-450:]}')
+                        remaining=deadline-time.monotonic()
+                        if remaining<=0:
+                            raise SystemExit('BROWSER_INTERACTION := INCOMPLETE_TIMEOUT; no terminal browser result')
+                        RESULT_READY.wait(min(remaining,0.1))
+                    result=RESULT
+                finally:
+                    if p.poll() is None:
+                        p.terminate()
+                        try:
+                            p.wait(timeout=5)
+                        except subprocess.TimeoutExpired:
+                            p.kill()
+                            p.wait(timeout=5)
             if result['status']!='PASS':
                 raise SystemExit('BROWSER_INTERACTION := FAIL '+str(result))
             print('BROWSER_INTERACTION := PASS '+json.dumps(result,sort_keys=True))
