@@ -7,9 +7,9 @@ const PROJECTS = {
     name: "Poincaré proof program",
     summary: "An independent Lean-assisted program studying combinatorial moves and 3-manifold topology. Classical Poincaré is proved; the independent global derivation remains open.",
     status: "OPEN · intermediate verified work is not global closure",
-    frontier: "Merged positional 1→4 insertion preserves list order around the selected tetrahedron. Positional closed-core preservation and global descent remain open.",
+    frontier: "G4 · Reordering tetrahedra or their vertices preserves the closed-core conditions and 2→3 moves. Global descent remains open.",
     source: "Inspect theorem hypotheses, exact revision, build logs and axiom dependencies before citing an intermediate result.",
-    url: "https://github.com/inaciovasquez2020/poincare-new-derivation"
+    url: "https://github.com/inaciovasquez2020/poincare-new-derivation#g4-representation-invariance"
   },
   chronos: {
     tag: "MATHEMATICAL PHYSICS / COMPUTATION",

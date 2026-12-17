@@ -4,6 +4,12 @@ This repository hosts the public research portal and primary GitHub Pages site f
 
 This repository hosts the canonical root page for the public research surface.
 
+## Poincaré G4 · 17 December 2026
+
+Lean verified 24 G4 declarations covering representation changes, 2→3 Pachner moves, closed-core equivalence and conditional shelling arithmetic. The independent global derivation remains open.
+
+[PR #221](https://github.com/inaciovasquez2020/poincare-new-derivation/pull/221) · [24/24 axiom reports](https://github.com/inaciovasquez2020/poincare-new-derivation/actions/runs/50080462724/job/154399502003) · [Representation transport](https://github.com/inaciovasquez2020/poincare-new-derivation/blob/4a95c7bd03ed24c6878467b7276a0f374d70bf71/lean/Poincare/G4RepresentationTransport.lean) · [Closed-core transport](https://github.com/inaciovasquez2020/poincare-new-derivation/blob/4a95c7bd03ed24c6878467b7276a0f374d70bf71/lean/Poincare/G4ClosedCoreTransport.lean)
+
 ## Start Here / Verification Path
 1. [GitHub profile README](https://github.com/inaciovasquez2020/inaciovasquez2020)
 2. [URF core](https://github.com/inaciovasquez2020/urf-core)

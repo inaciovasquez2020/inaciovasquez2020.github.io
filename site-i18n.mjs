@@ -766,12 +766,12 @@ export const extraRows = [
     "OFFEN · verifizierte Zwischenergebnisse sind kein globaler Abschluss"
   ],
   [
-    "Merged positional 1→4 insertion preserves list order around the selected tetrahedron. Positional closed-core preservation and global descent remain open.",
-    "A inserção posicional 1→4 integrada preserva a ordem da lista ao redor do tetraedro selecionado. A preservação posicional do núcleo fechado e a descida global continuam em aberto.",
-    "La inserción posicional 1→4 integrada preserva el orden de la lista alrededor del tetraedro seleccionado. La preservación posicional del núcleo cerrado y el descenso global siguen abiertos.",
-    "已合并的位置式 1→4 插入保持所选四面体周围的列表顺序。位置式闭核保持与全局下降仍未解决。",
-    "L’insertion positionnelle 1→4 intégrée préserve l’ordre de la liste autour du tétraèdre choisi. La préservation positionnelle du noyau fermé et la descente globale restent ouvertes.",
-    "Die integrierte positionelle 1→4-Einfügung erhält die Listenreihenfolge um das gewählte Tetraeder. Positionelle Erhaltung des geschlossenen Kerns und globaler Abstieg bleiben offen."
+    "G4 · Reordering tetrahedra or their vertices preserves the closed-core conditions and 2→3 moves. Global descent remains open.",
+    "G4 · Reordenar tetraedros ou seus vértices preserva as condições de núcleo fechado e os movimentos 2→3. A descida global continua em aberto.",
+    "G4 · Reordenar los tetraedros o sus vértices conserva las condiciones de núcleo cerrado y los movimientos 2→3. El descenso global sigue abierto.",
+    "G4 · 重新排列四面体或其顶点不会改变闭核条件和 2→3 变换。全局下降问题仍未解决。",
+    "G4 · Réordonner les tétraèdres ou leurs sommets préserve les conditions de noyau fermé et les mouvements 2→3. La descente globale reste ouverte.",
+    "G4 · Die Umordnung der Tetraeder oder ihrer Ecken erhält die Bedingungen für einen geschlossenen Kern und die 2→3-Züge. Der globale Abstieg bleibt offen."
   ],
   [
     "Inspect theorem hypotheses, exact revision, build logs and axiom dependencies before citing an intermediate result.",
