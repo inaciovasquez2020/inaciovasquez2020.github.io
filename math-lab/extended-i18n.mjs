@@ -221,6 +221,13 @@ const METRIC_AUDIT_LINK_TRANSLATIONS={
 };
 for(const [language,label] of Object.entries(METRIC_AUDIT_LINK_TRANSLATIONS))
  DICTIONARIES[language]['Exact local metric audit (EN)']=label;
+
+DICTIONARIES["en"]["Research evidence and novelty audit · 23 December 2026 (English)"]="Research evidence and novelty audit · 23 December 2026 (English)";
+DICTIONARIES["pt-BR"]["Research evidence and novelty audit · 23 December 2026 (English)"]="Auditoria de evidências e originalidade · 23 de dezembro de 2026 (inglês)";
+DICTIONARIES["es"]["Research evidence and novelty audit · 23 December 2026 (English)"]="Auditoría de evidencia y originalidad · 23 de diciembre de 2026 (inglés)";
+DICTIONARIES["zh-Hans"]["Research evidence and novelty audit · 23 December 2026 (English)"]="研究证据与创新性审查 · 2026年12月23日（英语）";
+DICTIONARIES["fr"]["Research evidence and novelty audit · 23 December 2026 (English)"]="Audit des preuves et de l’originalité · 23 décembre 2026 (anglais)";
+DICTIONARIES["de"]["Research evidence and novelty audit · 23 December 2026 (English)"]="Prüfung der Evidenz und Neuheit · 23. Dezember 2026 (Englisch)";
 const select=typeof document!=='undefined'?document.getElementById('ui-language'):null;
 const originals=new WeakMap();
 const attributeOriginals=new WeakMap();
