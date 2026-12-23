@@ -79,9 +79,39 @@ def test_unchanged_source_of_truth_bounded():
     assert (ROOT / "docs/FORMAL_VERIFICATION_BOUNDARY.html").is_file()
 
 
+
+def test_dated_research_audit_routes():
+    audit = ROOT / "research/novelty-audit-20261223.html"
+    assert audit.is_file()
+    class AnchorParser(HTMLParser):
+        def __init__(self):
+            super().__init__()
+            self.ids = set()
+        def handle_starttag(self, tag, attrs):
+            attrs = dict(attrs)
+            if "id" in attrs:
+                self.ids.add(attrs["id"])
+    parser = AnchorParser()
+    parser.feed(audit.read_text(encoding="utf-8"))
+    assert {"chronos", "dfm", "urf", "poincare"} <= parser.ids
+    for page in (*PAGES[:1], "publications.html", "vasquez-index/index.html",
+                 "math-lab/index.html", "research-network/index.html"):
+        links = ExtractLinks()
+        current = ROOT / page
+        links.feed(current.read_text(encoding="utf-8"))
+        assert any(
+            (current.parent / urlsplit(href).path).resolve() == audit
+            for href in links.links if not urlsplit(href).scheme
+        ), page
+    network = (ROOT / "research-network/index.html").read_text(encoding="utf-8")
+    assert "showCheckpoint(id)" in network and "showCheckpoint(null)" in network
+    assert "/phase-transition-pnp" not in audit.read_text(encoding="utf-8")
+
+
 if __name__ == "__main__":
     test_subpages_have_consistent_public_navigation()
     test_local_links_and_assets_resolve()
     test_pages_dont_link_to_private_research()
     test_unchanged_source_of_truth_bounded()
+    test_dated_research_audit_routes()
     print("PUBLIC_NAVIGATION := PASS")
