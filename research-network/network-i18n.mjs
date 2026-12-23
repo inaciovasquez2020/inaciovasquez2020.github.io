@@ -1,5 +1,7 @@
 // Display-only localization; canonical graph snapshot remains untouched.
 export const rows=[
+  ["Research evidence and novelty audit · 23 December 2026 (English)","Auditoria de evidências e originalidade · 23 de dezembro de 2026 (inglês)","Auditoría de evidencia y originalidad · 23 de diciembre de 2026 (inglés)","研究证据与创新性审查 · 2026年12月23日（英语）","Audit des preuves et de l’originalité · 23 décembre 2026 (anglais)","Prüfung der Evidenz und Neuheit · 23. Dezember 2026 (Englisch)"],
+  ["Inspect the selected program’s evidence and novelty boundary (English)","Consultar as evidências e os limites de originalidade do programa selecionado (inglês)","Consultar la evidencia y los límites de originalidad del programa seleccionado (inglés)","查看所选项目的证据及创新性边界（英语）","Consulter les preuves et les limites d’originalité du programme sélectionné (anglais)","Evidenz und Neuheitsgrenze des ausgewählten Programms ansehen (Englisch)"],
   [
     "Research home",
     "Página inicial",
